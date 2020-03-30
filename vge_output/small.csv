@@ -1,0 +1,5 @@
+jobid,status,unique_jobid,sendvgetime,return_code,max_task,pipeline_pid,pipeline_parent_pid,execjobid,sendtoworker,worker,filename,bulkjob_id,command_id,start_time,finish_time,elapsed_time
+0,done,0,2020-03-12 16:49:59.905097,,126,2986,2952,0,True,38,test_2986_20200312_1649_594.sh.0,0,0,,,
+1,wait,0,2020-03-12 16:49:59.905097,1,126,2986,2952,1,True,24,test_2986_20200312_1649_594.sh.1,1,0,,,
+2,wait,0,2020-03-12 16:49:59.905097,0,126,2986,2952,2,True,15,test_2986_20200312_1649_594.sh.2,2,0,,,
+3,wait,0,2020-03-12 16:49:59.905097,,126,2986,2952,3,True,21,test_2986_20200312_1649_594.sh.3,3,0,,,
